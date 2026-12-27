@@ -18,7 +18,7 @@ Dự án portfolio cá nhân (1 người), thực hiện tuần tự từ `T00` 
 - [x] **T06** Bộ sinh câu và bộ chấm, 5 kỹ năng P0 (SRS 5.3). *Xong khi:* test sinh 1000 bộ mỗi kỹ năng đều đúng điều kiện.
 - [x] **T07** API phiên luyện tập và tính điểm (FR-11, SRS 5.1, BR-10, BR-11). *Xong khi:* test đủ 6 dòng ví dụ; gọi finish hai lần không cộng thêm; `awarded = 0` không tạo dòng `point_transactions`.
 - [x] **T08** Trang chủ học sinh, màn hình làm bài, bàn phím số. *Xong khi:* làm trọn một phiên trên điện thoại; tải lại trang vẫn làm tiếp được (giữ gợi ý/đáp án đã giải quyết).
-- [ ] **T09** Hoạt ảnh ANI-01 đến ANI-04 (phần P0). *Xong khi:* bỏ qua được, đúng các trường hợp ở ANI-03, chế độ giảm chuyển động hoạt động.
+- [x] **T09** Hoạt ảnh ANI-01 đến ANI-04 (phần P0). *Xong khi:* bỏ qua được, đúng các trường hợp ở ANI-03, chế độ giảm chuyển động hoạt động.
 - [ ] **T10** Lớp và học sinh: tạo lớp, thêm, sửa, ngưng học, cấp lại PIN, in thẻ (FR-06, 08). *Xong khi:* học sinh mới đăng nhập được bằng thông tin trên thẻ; học sinh ngưng học bị thu hồi phiên ngay.
 - [ ] **T11** Nhập Excel và file mẫu (FR-07). *Xong khi:* file 30 dòng có tên trùng, tên lỗi được xử lý đúng.
 - [ ] **T12** Báo cáo lớp (FR-21), dùng dữ liệu seed. *Xong khi:* số liệu khớp khi tính tay cho 1 học sinh; chưa có phiên hoàn thành hiện `—`.
