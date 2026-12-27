@@ -10,7 +10,7 @@ Dự án portfolio cá nhân (1 người), thực hiện tuần tự từ `T00` 
 - [x] **T01** Chạy `create-next-app` vào thư mục trống, sau đó chép `SRS.md`, `TASKS.md` và ghép `AGENTS.md` (giữ nguyên khối `nextjs-agent-rules`); cài thư viện cố định, thêm script, `.env.example`, cấu hình Vitest. *Xong khi:* `npm run dev`, `lint`, `typecheck`, `test` chạy được.
 - [x] **T02** Tạo CSDL Neon (`littlelearn-db`), đưa trang trống lên Vercel (`https://littlelearn-eta.vercel.app`). *Xong khi:* có link online. (Gói Hobby của Vercel chỉ dành cho dự án phi thương mại.)
 - [x] **T03** Viết schema Drizzle theo SRS mục 7, script seed. *Xong khi:* `db:push` và `db:seed` chạy được; có môn và kỹ năng, 1 giáo viên, 1 phụ huynh, lớp 3A với 8 học sinh giả, 5 món quà, lịch sử luyện tập 7 ngày.
-- [ ] **T04** Đăng nhập 3 vai trò, nút dùng thử, phân quyền (FR-01, 02, 04, 27). *Xong khi:* truy cập trái quyền nhận 404.
+- [x] **T04** Đăng nhập 3 vai trò, nút dùng thử, phân quyền (FR-01, 02, 04, 27). *Xong khi:* truy cập trái quyền nhận 404.
 - [ ] **T05** Viết `lib/contracts.ts` cho toàn bộ API ở SRS mục 8, hàm `vnDate()`. *Xong khi:* kiểu dữ liệu vào/ra khớp SRS mục 8 và có unit test cho `vnDate()`.
 
 ## M1 – Vòng lõi
