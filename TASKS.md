@@ -25,9 +25,9 @@ Dự án portfolio cá nhân (1 người), thực hiện tuần tự từ `T00` 
 
 ## M2 – Đổi quà và phụ huynh
 
-- [ ] **T13** Cửa hàng quà, gửi và hủy yêu cầu (FR-19). *Xong khi:* đủ các nghiệm thu của FR-19, bấm hai lần chỉ tạo 1 yêu cầu.
-- [ ] **T14** Danh mục quà; duyệt, từ chối, trao (FR-18, SRS 5.2). *Xong khi:* điểm và số lượng đúng sau mỗi bước.
-- [ ] **T15** Trang phụ huynh (FR-22). *Xong khi:* phụ huynh mẫu chỉ thấy đúng con mình (`revoked_at IS NULL`).
+- [x] **T13** Cửa hàng quà, gửi và hủy yêu cầu (FR-19). *Xong khi:* đủ các nghiệm thu của FR-19, bấm hai lần chỉ tạo 1 yêu cầu.
+- [x] **T14** Danh mục quà; duyệt, từ chối, trao (FR-18, SRS 5.2). *Xong khi:* điểm và số lượng đúng sau mỗi bước.
+- [x] **T15** Trang phụ huynh (FR-22). *Xong khi:* phụ huynh mẫu chỉ thấy đúng con mình (`revoked_at IS NULL`).
 
 ## M3 – Hoàn thiện
 
