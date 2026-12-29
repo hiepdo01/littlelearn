@@ -1,6 +1,8 @@
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { LogoutButton } from "@/components/auth/LogoutButton";
 import { ClassDetailClient } from "@/components/teacher/ClassDetailClient";
+import { AppError } from "@/lib/errors";
 import { requirePageRole } from "@/lib/services/auth";
 import { getClassReport } from "@/lib/services/teacher";
 
@@ -9,7 +11,16 @@ export default async function TeacherClassPage(props: {
 }) {
   const teacher = await requirePageRole("teacher");
   const { classId } = await props.params;
-  const { classInfo, students } = await getClassReport(teacher, classId);
+  let data: Awaited<ReturnType<typeof getClassReport>>;
+  try {
+    data = await getClassReport(teacher, classId);
+  } catch (error) {
+    if (error instanceof AppError && error.status === 404) {
+      notFound();
+    }
+    throw error;
+  }
+  const { classInfo, students } = data;
 
   return (
     <main className="mx-auto min-h-screen w-full max-w-5xl px-4 py-5 sm:py-8">

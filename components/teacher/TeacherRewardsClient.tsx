@@ -341,7 +341,7 @@ export function TeacherRewardsClient({
                     key={em}
                     type="button"
                     onClick={() => setIcon(em)}
-                    className={`flex h-11 w-11 items-center justify-center rounded-xl border text-xl ${
+                    className={`flex h-12 w-12 items-center justify-center rounded-xl border text-xl ${
                       icon === em
                         ? "border-sky-600 bg-sky-50"
                         : "border-slate-200 bg-white hover:bg-slate-50"
@@ -356,7 +356,7 @@ export function TeacherRewardsClient({
                   maxLength={16}
                   value={icon}
                   onChange={(e) => setIcon(e.target.value)}
-                  className="h-11 w-16 rounded-xl border border-slate-300 px-2 text-center text-xl"
+                  className="h-12 w-16 rounded-xl border border-slate-300 px-2 text-center text-xl"
                 />
               </div>
             </div>

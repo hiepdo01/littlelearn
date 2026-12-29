@@ -31,10 +31,10 @@ Dự án portfolio cá nhân (1 người), thực hiện tuần tự từ `T00` 
 
 ## M3 – Hoàn thiện
 
-- [ ] **T16** Rà giao diện 360 px, bàn phím, độ tương phản, trạng thái trống và lỗi.
-- [ ] **T17** E2E cho luồng demo chính (SRS 1.1).
-- [ ] **T18** Tự kiểm thử toàn bộ luồng + edge cases, sửa hết lỗi phát hiện.
-- [ ] **T19** README: link demo, ảnh, sơ đồ kiến trúc, các quyết định kỹ thuật & bài học rút ra (phục vụ phỏng vấn).
+- [x] **T16** Rà giao diện 360 px, bàn phím, độ tương phản, trạng thái trống và lỗi.
+- [x] **T17** E2E cho luồng demo chính (SRS 1.1).
+- [x] **T18** Tự kiểm thử toàn bộ luồng + edge cases, sửa hết lỗi phát hiện.
+- [x] **T19** README: link demo, ảnh, sơ đồ kiến trúc, các quyết định kỹ thuật & bài học rút ra (phục vụ phỏng vấn).
 - [ ] **T20** Quay video demo 3–5 phút.
 
 ---

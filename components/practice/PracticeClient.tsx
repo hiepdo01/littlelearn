@@ -406,7 +406,7 @@ export function PracticeClient({ skillCode, skillName }: PracticeClientProps) {
           <LogoutButton />
         </header>
 
-        <section className="mt-4 overflow-hidden rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
+        <section className="mt-4 overflow-hidden rounded-3xl border border-slate-200 bg-white p-4 shadow-sm sm:p-7">
           <div className="flex items-center justify-between gap-2">
             <h1 className="text-xl font-extrabold text-slate-900 sm:text-2xl">
               {skillName}
@@ -422,7 +422,7 @@ export function PracticeClient({ skillCode, skillName }: PracticeClientProps) {
           </div>
 
           <ol
-            className="mt-3 grid grid-cols-10 gap-1.5"
+            className="mt-3 grid grid-cols-10 gap-1 sm:gap-1.5"
             aria-label="Tiến độ 10 câu"
           >
             {Array.from({ length: QUESTIONS_PER_SESSION }, (_, idx) => {
